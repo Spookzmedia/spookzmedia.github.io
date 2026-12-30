@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -21,6 +20,8 @@ a {
     text-decoration: none;
 }
 
+/* HEADER */
+
 .header {
     width: 100%;
     padding: 24px 7%;
@@ -30,14 +31,17 @@ a {
     border-bottom: 1px solid #292929;
 }
 
-.logo, .footer-logo {
+.logo,
+.footer-logo {
     font-size: 25px;
     font-weight: 900;
     letter-spacing: -1px;
 }
 
-.logo span, .footer-logo span,
-.hero h1 span, h2 span {
+.logo span,
+.footer-logo span,
+.hero h1 span,
+h2 span {
     color: #D71935;
 }
 
@@ -56,6 +60,8 @@ a {
     color: #D71935;
 }
 
+/* HERO */
+
 .hero {
     min-height: 570px;
     padding: 120px 7%;
@@ -65,7 +71,8 @@ a {
     justify-content: center;
 }
 
-.hero-small, .eyebrow {
+.hero-small,
+.eyebrow {
     color: #D71935;
     font-size: 11px;
     font-weight: bold;
@@ -86,7 +93,8 @@ a {
     font-size: 12px;
 }
 
-.hero-button, .contact-button {
+.hero-button,
+.contact-button {
     display: inline-block;
     margin-top: 35px;
     padding: 15px 24px;
@@ -98,10 +106,13 @@ a {
     transition: 0.3s;
 }
 
-.hero-button:hover, .contact-button:hover {
+.hero-button:hover,
+.contact-button:hover {
     background: white;
     color: #101010;
 }
+
+/* BRAND MARQUEE */
 
 .brand-marquee {
     overflow: hidden;
@@ -129,9 +140,16 @@ a {
 }
 
 @keyframes brandScroll {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
 }
+
+/* GENERAL SECTIONS */
 
 .section {
     padding: 110px 7%;
@@ -141,7 +159,9 @@ a {
     margin-bottom: 65px;
 }
 
-.section-heading h2, .about h2, .contact h2 {
+.section-heading h2,
+.about h2,
+.contact h2 {
     font-size: clamp(40px, 7vw, 75px);
     font-weight: 900;
     letter-spacing: -3px;
@@ -154,6 +174,8 @@ a {
     color: #999;
     line-height: 1.8;
 }
+
+/* PORTFOLIO */
 
 .portfolio-category {
     margin-bottom: 65px;
@@ -229,9 +251,97 @@ a {
     from {
         transform: translateX(0);
     }
+
     to {
         transform: translateX(-50%);
     }
+}
+
+/* PRICES */
+
+.prices {
+    border-top: 1px solid #292929;
+}
+
+.price-category {
+    margin-bottom: 65px;
+}
+
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.price-card {
+    background: #151515;
+    border: 1px solid #333;
+    padding: 30px;
+    transition: border-color 0.3s;
+}
+
+.price-card:hover {
+    border-color: #D71935;
+}
+
+.price-name {
+    color: #D71935;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.price-card h3 {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 18px;
+    letter-spacing: -1px;
+}
+
+.price-card p:not(.price-name) {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.price-addon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: 18px;
+    padding: 25px 30px;
+    border: 1px solid #333;
+    background: #151515;
+}
+
+.price-addon h4 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.price-addon p {
+    color: #999;
+    font-size: 13px;
+}
+
+.price-addon h3 {
+    color: #D71935;
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+.price-feature {
+    max-width: 500px;
+}
+
+.price-note {
+    color: #D71935;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 /* ABOUT */
@@ -348,6 +458,7 @@ a {
 /* MOBILE */
 
 @media (max-width: 700px) {
+
     .header {
         padding: 20px 5%;
         flex-direction: column;
@@ -356,6 +467,8 @@ a {
 
     .nav {
         gap: 17px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     .nav a {
@@ -382,6 +495,14 @@ a {
         flex-basis: 210px;
     }
 
+    .price-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .price-addon {
+        padding: 20px;
+    }
+
     .about {
         grid-template-columns: 1fr;
         gap: 25px;
@@ -397,20 +518,24 @@ a {
     }
 }
 
+/* REDUCED MOTION */
+
 @media (prefers-reduced-motion: reduce) {
+
     .image-marquee-track,
     .marquee-track {
         animation: none;
     }
 }
 
-/* =========================
-   SP00KZ FOUR-POINT STAR CURSOR
-========================= */
+/* SP00KZ FOUR-POINT STAR CURSOR */
 
 @media (pointer: fine) {
 
-    body, a, button, img {
+    body,
+    a,
+    button,
+    img {
         cursor: none;
     }
 
@@ -426,6 +551,7 @@ a {
         line-height: 1;
 
         transform: translate(-50%, -50%);
+
         transition:
             color 0.2s ease,
             text-shadow 0.2s ease,
@@ -440,8 +566,8 @@ a {
 }
 
 @media (pointer: coarse) {
+
     .custom-cursor {
         display: none;
     }
 }
-
